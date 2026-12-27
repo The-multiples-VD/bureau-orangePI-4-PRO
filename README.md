@@ -8,7 +8,7 @@ Je voulais une alternative beaucoup moins cher que les raperbery pi pour plus au
 Il a 6Go de ram drr 5 un npu et un gpu, cela dit, l’os proposer par le vendeur ne profite pas de l’acélération graphique sur le bureau ni dans les application, en revanche le npu lui fonctionne.
 
 J’ai tester la version « blluseye »,  « bookwom », et « trixie » en 1.0.8 mais cela ne régler pas les problème de fluidité.
-Je peut également relever les température relativement élever sur les composent tel que la ram le cpu le npu et le gpu. 65°C en moyenne sur bureaux sans utiliser de dissipation thermique passive ou active, la carte est toujours a nue. 
+Je peut également relever les température relativement élever sur les composent tel que la ram le cpu le npu et le gpu. 65°C en moyenne sur bureaux sans utiliser de dissipation thermique passive ou active, la carte est toujours a nue. De plus les redémarages font planter les distribution au chargement.
 
 Celon chat gpt sa serait du au manque des driver nécessaire au bon fonctionnement du gpu alors c’est le cpu qui prend le relais pour générée l’environnement graphique.
 
